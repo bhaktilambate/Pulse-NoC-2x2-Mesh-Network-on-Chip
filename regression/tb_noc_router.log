@@ -1,0 +1,12 @@
+======================================
+ PULSE NoC - Router Testbench
+======================================
+PASS: Header routed from Local to East
+PASS: Body flit follows reserved route
+PASS: Tail flit completes packet
+PASS: No routing errors
+PASS: No crossbar conflicts
+--------------------------------------
+ALL ROUTER TESTS PASSED
+======================================
+tb/tb_noc_router.sv:254: $finish called at 121000 (1ps)

@@ -1,0 +1,14 @@
+======================================
+ PULSE NoC - Flow Control Testbench
+======================================
+PASS: No valid input
+PASS: Successful handshake
+PASS: Downstream backpressure
+PASS: Second successful transfer
+PASS: Invalid data suppression
+PASS: Receiver not ready with no valid input
+PASS: Payload integrity
+--------------------------------------
+ALL FLOW CONTROL TESTS PASSED
+======================================
+tb/tb_flow_control.sv:154: $finish called at 7000 (1ps)

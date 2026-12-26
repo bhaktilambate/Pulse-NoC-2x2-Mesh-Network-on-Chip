@@ -1,0 +1,16 @@
+========================================
+ PULSE NoC - XY ROUTING TESTBENCH
+========================================
+[PASS] East routing
+[PASS] West routing
+[PASS] North routing
+[PASS] South routing
+[PASS] Local routing
+[PASS] XY priority: East before North
+[PASS] Invalid destination coordinate
+----------------------------------------
+TOTAL PASSED : 7
+TOTAL FAILED : 0
+----------------------------------------
+RESULT: ALL TESTS PASSED
+tb/tb_xy_route_compute.sv:113: $finish called at 35000 (1ps)

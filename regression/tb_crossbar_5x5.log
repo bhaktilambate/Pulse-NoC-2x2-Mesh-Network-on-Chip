@@ -1,0 +1,18 @@
+======================================
+ PULSE NoC - 5x5 Crossbar Testbench
+======================================
+PASS: No outputs enabled
+PASS: Single input-to-output transfer
+PASS: Single transfer data integrity
+PASS: Three simultaneous independent transfers
+PASS: Simultaneous transfer data integrity
+PASS: Five simultaneous independent transfers
+PASS: Five-port data integrity
+PASS: Duplicate input selection conflict
+PASS: Downstream backpressure
+PASS: Invalid input selection
+PASS: Selected input is not valid
+--------------------------------------
+ALL CROSSBAR TESTS PASSED
+======================================
+tb/tb_crossbar_5x5.sv:211: $finish called at 8000 (1ps)

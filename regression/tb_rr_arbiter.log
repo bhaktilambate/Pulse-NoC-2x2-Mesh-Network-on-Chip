@@ -1,0 +1,20 @@
+======================================
+ PULSE NoC - Round-Robin Arbiter Test
+======================================
+PASS: No requests
+PASS: Single requester
+PASS: Initial priority
+PASS: Priority advances to requester 1
+PASS: Priority advances to requester 2
+PASS: Priority advances to requester 3
+PASS: Priority advances to requester 4
+PASS: Priority wraps to requester 0
+PASS: Grant held when downstream not ready
+PASS: Priority remains unchanged
+PASS: Sparse request selects requester 2
+PASS: Sparse request selects requester 4
+PASS: No grant after requests deassert
+--------------------------------------
+ALL ROUND-ROBIN ARBITER TESTS PASSED
+======================================
+tb/tb_rr_arbiter.sv:164: $finish called at 98000 (1ps)
