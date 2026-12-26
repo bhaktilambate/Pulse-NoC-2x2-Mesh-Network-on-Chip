@@ -1,0 +1,299 @@
+
+-- Running command `
+read_json results/synthesis/staged/pulse_noc_techmapped.json
+hierarchy -check -top noc_mesh_2x2
+check
+stat
+' --
+
+1. Executing JSON frontend.
+Importing module xy_route_compute from JSON tree.
+Importing module noc_mesh_2x2 from JSON tree.
+Importing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5 from JSON tree.
+Importing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo from JSON tree.
+Importing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer from JSON tree.
+Importing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router from JSON tree.
+Importing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router from JSON tree.
+Importing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter from JSON tree.
+Importing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router from JSON tree.
+Importing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router from JSON tree.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+
+2.2. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+Removed 0 unused modules.
+
+3. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router...
+Checking module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router...
+Checking module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter...
+Checking module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router...
+Checking module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router...
+Checking module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer...
+Checking module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo...
+Checking module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5...
+Checking module noc_mesh_2x2...
+Checking module xy_route_compute...
+Found and reported 0 problems.
+
+4. Printing statistics.
+
+=== $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router ===
+
+   Number of wires:                807
+   Number of wire bits:           5092
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1454
+     $_AND_                        245
+     $_DFFE_PP_                     15
+     $_MUX_                        647
+     $_NOT_                        201
+     $_OR_                         285
+     $_SDFFE_PN0P_                  20
+     $_SDFF_PN0_                     5
+     $_XOR_                         20
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     xy_route_compute                5
+
+=== $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router ===
+
+   Number of wires:                807
+   Number of wire bits:           5092
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1454
+     $_AND_                        245
+     $_DFFE_PP_                     15
+     $_MUX_                        647
+     $_NOT_                        201
+     $_OR_                         285
+     $_SDFFE_PN0P_                  20
+     $_SDFF_PN0_                     5
+     $_XOR_                         20
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     xy_route_compute                5
+
+=== $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter ===
+
+   Number of wires:                177
+   Number of wire bits:           6347
+   Number of public wires:          23
+   Number of public wire bits:     235
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                292
+     $_AND_                         79
+     $_MUX_                        109
+     $_NOT_                         45
+     $_OR_                          32
+     $_SDFFE_PN0P_                   3
+     $_XOR_                         24
+
+=== $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router ===
+
+   Number of wires:                807
+   Number of wire bits:           5092
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1454
+     $_AND_                        245
+     $_DFFE_PP_                     15
+     $_MUX_                        647
+     $_NOT_                        201
+     $_OR_                         285
+     $_SDFFE_PN0P_                  20
+     $_SDFF_PN0_                     5
+     $_XOR_                         20
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     xy_route_compute                5
+
+=== $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router ===
+
+   Number of wires:                807
+   Number of wire bits:           5092
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1454
+     $_AND_                        245
+     $_DFFE_PP_                     15
+     $_MUX_                        647
+     $_NOT_                        201
+     $_OR_                         285
+     $_SDFFE_PN0P_                  20
+     $_SDFF_PN0_                     5
+     $_XOR_                         20
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     xy_route_compute                5
+
+=== $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer ===
+
+   Number of wires:                 19
+   Number of wire bits:            212
+   Number of public wires:          19
+   Number of public wire bits:     212
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $_AND_                          2
+     $_NOT_                          2
+     $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+
+=== $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo ===
+
+   Number of wires:                 72
+   Number of wire bits:            863
+   Number of public wires:          21
+   Number of public wire bits:     405
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                718
+     $_AND_                         22
+     $_DFFE_PP_                    256
+     $_MUX_                        396
+     $_NOT_                         17
+     $_OR_                          12
+     $_SDFFE_PN0P_                   7
+     $_SDFF_PN0_                     2
+     $_XOR_                          6
+
+=== $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5 ===
+
+   Number of wires:               1039
+   Number of wire bits:          24050
+   Number of public wires:          28
+   Number of public wire bits:    1262
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               8156
+     $_AND_                       1524
+     $_MUX_                       5256
+     $_NOT_                        234
+     $_OR_                        1015
+     $_XOR_                        127
+
+=== noc_mesh_2x2 ===
+
+   Number of wires:                 42
+   Number of wire bits:           3250
+   Number of public wires:          42
+   Number of public wire bits:    3250
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router      1
+     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router      1
+     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router      1
+     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router      1
+
+=== xy_route_compute ===
+
+   Number of wires:                 30
+   Number of wire bits:            115
+   Number of public wires:           9
+   Number of public wire bits:      78
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 40
+     $_AND_                          8
+     $_MUX_                         10
+     $_NOT_                          9
+     $_OR_                           9
+     $_XOR_                          4
+
+=== design hierarchy ===
+
+   noc_mesh_2x2                      1
+     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+
+   Number of wires:              13386
+   Number of wire bits:         270558
+   Number of public wires:        1838
+   Number of public wire bits:   34710
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              59456
+     $_AND_                       9296
+     $_DFFE_PP_                   5180
+     $_MUX_                      33912
+     $_NOT_                       3200
+     $_OR_                        6260
+     $_SDFFE_PN0P_                 280
+     $_SDFF_PN0_                    60
+     $_XOR_                       1268
+
+End of script. Logfile hash: 5980eca08b, CPU: user 0.41s system 0.09s, MEM: 143.02 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 62% 2x read_json (0 sec), 31% 1x check (0 sec), ...

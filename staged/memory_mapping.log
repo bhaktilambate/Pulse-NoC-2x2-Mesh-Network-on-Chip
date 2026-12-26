@@ -1,0 +1,863 @@
+
+-- Running command `
+read_json results/synthesis/staged/pulse_noc_coarse.json
+
+hierarchy -check -top noc_mesh_2x2
+
+memory_map
+
+opt
+
+check
+
+stat -top noc_mesh_2x2
+
+write_json results/synthesis/staged/pulse_noc_memory_mapped.json
+' --
+
+1. Executing JSON frontend.
+Importing module xy_route_compute from JSON tree.
+Importing module noc_mesh_2x2 from JSON tree.
+Importing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5 from JSON tree.
+Importing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo from JSON tree.
+Importing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer from JSON tree.
+Importing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router from JSON tree.
+Importing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router from JSON tree.
+Importing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter from JSON tree.
+Importing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router from JSON tree.
+Importing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router from JSON tree.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+
+2.2. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+Removed 0 unused modules.
+
+3. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \saved_route in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router:
+  created 5 $dff cells and 0 static cells of width 3.
+  read interface: 0 $dff and 35 $mux cells.
+  write interface: 50 write mux blocks.
+Mapping memory \saved_route in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router:
+  created 5 $dff cells and 0 static cells of width 3.
+  read interface: 0 $dff and 35 $mux cells.
+  write interface: 50 write mux blocks.
+Mapping memory \saved_route in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router:
+  created 5 $dff cells and 0 static cells of width 3.
+  read interface: 0 $dff and 35 $mux cells.
+  write interface: 50 write mux blocks.
+Mapping memory \saved_route in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router:
+  created 5 $dff cells and 0 static cells of width 3.
+  read interface: 0 $dff and 35 $mux cells.
+  write interface: 50 write mux blocks.
+Mapping memory \mem in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo:
+  created 4 $dff cells and 0 static cells of width 64.
+  read interface: 0 $dff and 3 $mux cells.
+  write interface: 4 write mux blocks.
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+<suppressed ~235 debug messages>
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+<suppressed ~235 debug messages>
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+<suppressed ~235 debug messages>
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+<suppressed ~235 debug messages>
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+<suppressed ~4 debug messages>
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$14976.
+    dead port 2/2 on $mux $procmux$14976.
+Running muxtree optimizer on module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$11977.
+    dead port 2/2 on $mux $procmux$11977.
+Running muxtree optimizer on module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$7283.
+    dead port 2/2 on $mux $procmux$7283.
+Running muxtree optimizer on module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$18020.
+    dead port 2/2 on $mux $procmux$18020.
+Running muxtree optimizer on module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \noc_mesh_2x2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \xy_route_compute..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 8 multiplexer ports.
+<suppressed ~317 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+  Optimizing cells in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+  Optimizing cells in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+  Optimizing cells in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+  Optimizing cells in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+  Optimizing cells in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+  Optimizing cells in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+  Optimizing cells in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+  Optimizing cells in module \noc_mesh_2x2.
+  Optimizing cells in module \xy_route_compute.
+Performed a total of 0 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+Finding unused cells or wires in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+Finding unused cells or wires in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+Finding unused cells or wires in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+Finding unused cells or wires in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+Finding unused cells or wires in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+Finding unused cells or wires in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+Finding unused cells or wires in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+Finding unused cells or wires in module \noc_mesh_2x2..
+Finding unused cells or wires in module \xy_route_compute..
+Removed 0 unused cells and 1054 unused wires.
+<suppressed ~5 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \noc_mesh_2x2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \xy_route_compute..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~317 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+  Optimizing cells in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+  Optimizing cells in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+  Optimizing cells in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+  Optimizing cells in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+  Optimizing cells in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+  Optimizing cells in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+  Optimizing cells in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+  Optimizing cells in module \noc_mesh_2x2.
+  Optimizing cells in module \xy_route_compute.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\saved_route[4]$9 ($dff) from module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router (D = $memory\saved_route$wrmux[4][9][0]$y$695, Q = \saved_route[4]).
+Adding EN signal on $memory\saved_route[3]$7 ($dff) from module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router (D = $memory\saved_route$wrmux[3][9][0]$y$585, Q = \saved_route[3]).
+Adding EN signal on $memory\saved_route[2]$5 ($dff) from module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router (D = $memory\saved_route$wrmux[2][9][0]$y$487, Q = \saved_route[2]).
+Adding EN signal on $memory\saved_route[1]$3 ($dff) from module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router (D = $memory\saved_route$wrmux[1][9][0]$y$369, Q = \saved_route[1]).
+Adding EN signal on $memory\saved_route[0]$1 ($dff) from module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router (D = $memory\saved_route$wrmux[0][9][0]$y$257, Q = \saved_route[0]).
+Adding EN signal on $memory\saved_route[4]$704 ($dff) from module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router (D = $memory\saved_route$wrmux[4][9][0]$y$1390, Q = \saved_route[4]).
+Adding EN signal on $memory\saved_route[3]$702 ($dff) from module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router (D = $memory\saved_route$wrmux[3][9][0]$y$1280, Q = \saved_route[3]).
+Adding EN signal on $memory\saved_route[2]$700 ($dff) from module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router (D = $memory\saved_route$wrmux[2][9][0]$y$1182, Q = \saved_route[2]).
+Adding EN signal on $memory\saved_route[1]$698 ($dff) from module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router (D = $memory\saved_route$wrmux[1][9][0]$y$1064, Q = \saved_route[1]).
+Adding EN signal on $memory\saved_route[0]$696 ($dff) from module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router (D = $memory\saved_route$wrmux[0][9][0]$y$952, Q = \saved_route[0]).
+Adding EN signal on $memory\saved_route[4]$1399 ($dff) from module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router (D = $memory\saved_route$wrmux[4][9][0]$y$2085, Q = \saved_route[4]).
+Adding EN signal on $memory\saved_route[3]$1397 ($dff) from module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router (D = $memory\saved_route$wrmux[3][9][0]$y$1975, Q = \saved_route[3]).
+Adding EN signal on $memory\saved_route[2]$1395 ($dff) from module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router (D = $memory\saved_route$wrmux[2][9][0]$y$1877, Q = \saved_route[2]).
+Adding EN signal on $memory\saved_route[1]$1393 ($dff) from module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router (D = $memory\saved_route$wrmux[1][9][0]$y$1759, Q = \saved_route[1]).
+Adding EN signal on $memory\saved_route[0]$1391 ($dff) from module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router (D = $memory\saved_route$wrmux[0][9][0]$y$1647, Q = \saved_route[0]).
+Adding EN signal on $memory\saved_route[4]$2094 ($dff) from module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router (D = $memory\saved_route$wrmux[4][9][0]$y$2780, Q = \saved_route[4]).
+Adding EN signal on $memory\saved_route[3]$2092 ($dff) from module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router (D = $memory\saved_route$wrmux[3][9][0]$y$2670, Q = \saved_route[3]).
+Adding EN signal on $memory\saved_route[2]$2090 ($dff) from module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router (D = $memory\saved_route$wrmux[2][9][0]$y$2572, Q = \saved_route[2]).
+Adding EN signal on $memory\saved_route[1]$2088 ($dff) from module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router (D = $memory\saved_route$wrmux[1][9][0]$y$2454, Q = \saved_route[1]).
+Adding EN signal on $memory\saved_route[0]$2086 ($dff) from module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router (D = $memory\saved_route$wrmux[0][9][0]$y$2342, Q = \saved_route[0]).
+Adding EN signal on $memory\mem[3]$2787 ($dff) from module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo (D = $0$memwr$\mem$results/synthesis/converted/sync_fifo.v:68$1253_DATA[63:0]$1268, Q = \mem[3]).
+Adding EN signal on $memory\mem[2]$2785 ($dff) from module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo (D = $0$memwr$\mem$results/synthesis/converted/sync_fifo.v:68$1253_DATA[63:0]$1268, Q = \mem[2]).
+Adding EN signal on $memory\mem[1]$2783 ($dff) from module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo (D = $0$memwr$\mem$results/synthesis/converted/sync_fifo.v:68$1253_DATA[63:0]$1268, Q = \mem[1]).
+Adding EN signal on $memory\mem[0]$2781 ($dff) from module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo (D = $0$memwr$\mem$results/synthesis/converted/sync_fifo.v:68$1253_DATA[63:0]$1268, Q = \mem[0]).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+Finding unused cells or wires in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+Finding unused cells or wires in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+Finding unused cells or wires in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+Finding unused cells or wires in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+Finding unused cells or wires in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+Finding unused cells or wires in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+Finding unused cells or wires in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+Finding unused cells or wires in module \noc_mesh_2x2..
+Finding unused cells or wires in module \xy_route_compute..
+Removed 4 unused cells and 4 unused wires.
+<suppressed ~5 debug messages>
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \noc_mesh_2x2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \xy_route_compute..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~313 debug messages>
+
+4.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+  Optimizing cells in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+  Optimizing cells in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+  Optimizing cells in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+  Optimizing cells in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+  Optimizing cells in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+  Optimizing cells in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+  Optimizing cells in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+  Optimizing cells in module \noc_mesh_2x2.
+  Optimizing cells in module \xy_route_compute.
+Performed a total of 0 changes.
+
+4.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+<suppressed ~12 debug messages>
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 16 cells.
+
+4.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+Finding unused cells or wires in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+Finding unused cells or wires in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+Finding unused cells or wires in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+Finding unused cells or wires in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+Finding unused cells or wires in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+Finding unused cells or wires in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+Finding unused cells or wires in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+Finding unused cells or wires in module \noc_mesh_2x2..
+Finding unused cells or wires in module \xy_route_compute..
+Removed 0 unused cells and 16 unused wires.
+<suppressed ~4 debug messages>
+
+4.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \noc_mesh_2x2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \xy_route_compute..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~317 debug messages>
+
+4.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+  Optimizing cells in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+  Optimizing cells in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+  Optimizing cells in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+  Optimizing cells in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+  Optimizing cells in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+  Optimizing cells in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+  Optimizing cells in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+  Optimizing cells in module \noc_mesh_2x2.
+  Optimizing cells in module \xy_route_compute.
+Performed a total of 0 changes.
+
+4.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+Finding unused cells or wires in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+Finding unused cells or wires in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+Finding unused cells or wires in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+Finding unused cells or wires in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+Finding unused cells or wires in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+Finding unused cells or wires in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+Finding unused cells or wires in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+Finding unused cells or wires in module \noc_mesh_2x2..
+Finding unused cells or wires in module \xy_route_compute..
+
+4.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.30. Finished OPT passes. (There is nothing left to do.)
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router...
+Checking module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router...
+Checking module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter...
+Checking module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router...
+Checking module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router...
+Checking module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer...
+Checking module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo...
+Checking module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5...
+Checking module noc_mesh_2x2...
+Checking module xy_route_compute...
+Found and reported 0 problems.
+
+6. Printing statistics.
+
+=== $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router ===
+
+   Number of wires:                581
+   Number of wire bits:           3191
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                582
+     $and                           70
+     $dffe                           5
+     $eq                            65
+     $logic_and                     50
+     $logic_not                     25
+     $mux                          250
+     $ne                             5
+     $neg                           10
+     $not                           20
+     $or                            10
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     $pmux                           5
+     $reduce_and                    10
+     $reduce_bool                    5
+     $sdff                           1
+     $sdffe                         10
+     $shift                         15
+     $shiftx                        10
+     xy_route_compute                5
+
+=== $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router ===
+
+   Number of wires:                581
+   Number of wire bits:           3191
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                582
+     $and                           70
+     $dffe                           5
+     $eq                            65
+     $logic_and                     50
+     $logic_not                     25
+     $mux                          250
+     $ne                             5
+     $neg                           10
+     $not                           20
+     $or                            10
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     $pmux                           5
+     $reduce_and                    10
+     $reduce_bool                    5
+     $sdff                           1
+     $sdffe                         10
+     $shift                         15
+     $shiftx                        10
+     xy_route_compute                5
+
+=== $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter ===
+
+   Number of wires:                 63
+   Number of wire bits:            609
+   Number of public wires:          23
+   Number of public wire bits:     235
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 42
+     $add                            5
+     $eq                             1
+     $logic_and                      5
+     $logic_not                      4
+     $mod                            5
+     $mux                           14
+     $neg                            1
+     $sdffe                          1
+     $shift                          1
+     $shiftx                         5
+
+=== $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router ===
+
+   Number of wires:                581
+   Number of wire bits:           3191
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                582
+     $and                           70
+     $dffe                           5
+     $eq                            65
+     $logic_and                     50
+     $logic_not                     25
+     $mux                          250
+     $ne                             5
+     $neg                           10
+     $not                           20
+     $or                            10
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     $pmux                           5
+     $reduce_and                    10
+     $reduce_bool                    5
+     $sdff                           1
+     $sdffe                         10
+     $shift                         15
+     $shiftx                        10
+     xy_route_compute                5
+
+=== $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router ===
+
+   Number of wires:                581
+   Number of wire bits:           3191
+   Number of public wires:          61
+   Number of public wire bits:    1953
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                582
+     $and                           70
+     $dffe                           5
+     $eq                            65
+     $logic_and                     50
+     $logic_not                     25
+     $mux                          250
+     $ne                             5
+     $neg                           10
+     $not                           20
+     $or                            10
+     $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+     $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+     $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+     $pmux                           5
+     $reduce_and                    10
+     $reduce_bool                    5
+     $sdff                           1
+     $sdffe                         10
+     $shift                         15
+     $shiftx                        10
+     xy_route_compute                5
+
+=== $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer ===
+
+   Number of wires:                 19
+   Number of wire bits:            212
+   Number of public wires:          19
+   Number of public wire bits:     212
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  5
+     $logic_and                      2
+     $logic_not                      2
+     $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+
+=== $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo ===
+
+   Number of wires:                 60
+   Number of wire bits:            897
+   Number of public wires:          21
+   Number of public wire bits:     405
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 53
+     $add                            3
+     $and                            8
+     $dffe                           4
+     $eq                             5
+     $logic_and                      6
+     $logic_not                      5
+     $mux                           12
+     $not                            2
+     $pmux                           1
+     $reduce_bool                    1
+     $sdff                           2
+     $sdffe                          3
+     $sub                            1
+
+=== $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5 ===
+
+   Number of wires:                260
+   Number of wire bits:           5843
+   Number of public wires:          28
+   Number of public wire bits:    1262
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                253
+     $add                            5
+     $and                            4
+     $eq                            20
+     $ge                             5
+     $gt                             5
+     $logic_and                      5
+     $logic_not                      5
+     $lt                             5
+     $mux                          161
+     $neg                            5
+     $not                            4
+     $or                             4
+     $pmux                           9
+     $reduce_or                      1
+     $shift                          5
+     $shiftx                        10
+
+=== noc_mesh_2x2 ===
+
+   Number of wires:                 42
+   Number of wire bits:           3250
+   Number of public wires:          42
+   Number of public wire bits:    3250
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  4
+     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router      1
+     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router      1
+     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router      1
+     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router      1
+
+=== xy_route_compute ===
+
+   Number of wires:                 23
+   Number of wire bits:            100
+   Number of public wires:           9
+   Number of public wire bits:      78
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 17
+     $gt                             6
+     $logic_not                      1
+     $logic_or                       3
+     $lt                             2
+     $mux                            5
+
+=== design hierarchy ===
+
+   noc_mesh_2x2                      1
+     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router      1
+       $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter      5
+       $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer      5
+         $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo      1
+       $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5      1
+       xy_route_compute              5
+
+   Number of wires:               6706
+   Number of wire bits:          75746
+   Number of public wires:        1838
+   Number of public wire bits:   34710
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5596
+     $add                          180
+     $and                          456
+     $dffe                         100
+     $eq                           460
+     $ge                            20
+     $gt                           140
+     $logic_and                    480
+     $logic_not                    360
+     $logic_or                      60
+     $lt                            60
+     $mod                          100
+     $mux                         2264
+     $ne                            20
+     $neg                           80
+     $not                          136
+     $or                            56
+     $pmux                          76
+     $reduce_and                    40
+     $reduce_bool                   40
+     $reduce_or                      4
+     $sdff                          44
+     $sdffe                        120
+     $shift                        100
+     $shiftx                       180
+     $sub                           20
+
+7. Executing JSON backend.
+
+End of script. Logfile hash: 7fab54c785, CPU: user 0.81s system 0.01s, MEM: 47.48 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 25% 5x opt_expr (0 sec), 19% 4x opt_clean (0 sec), ...
