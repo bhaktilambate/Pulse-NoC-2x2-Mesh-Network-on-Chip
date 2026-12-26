@@ -1,0 +1,889 @@
+
+-- Running command `
+read_json results/synthesis/mapped/debug/after_dffunmap.json
+hierarchy -check -top noc_mesh_2x2
+dfflibmap -liberty /home/bhakti_lambate/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+opt
+check
+write_json results/synthesis/mapped/debug/after_dfflibmap.json
+' --
+
+1. Executing JSON frontend.
+Importing module xy_route_compute from JSON tree.
+Importing module noc_mesh_2x2 from JSON tree.
+Importing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5 from JSON tree.
+Importing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo from JSON tree.
+Importing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer from JSON tree.
+Importing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router from JSON tree.
+Importing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router from JSON tree.
+Importing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter from JSON tree.
+Importing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router from JSON tree.
+Importing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router from JSON tree.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+
+2.2. Analyzing design hierarchy..
+Top module:  \noc_mesh_2x2
+Used module:     $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router
+Used module:         $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter
+Used module:         $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer
+Used module:             $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo
+Used module:         \xy_route_compute
+Used module:         $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5
+Used module:     $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router
+Used module:     $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router
+Used module:     $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router
+Removed 0 unused modules.
+
+3. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+  cell sky130_fd_sc_hd__dfxtp_1 (noninv, pins=3, area=20.02) is a direct match for cell type $_DFF_P_.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+  cell sky130_fd_sc_hd__dfrtn_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_NN0_.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+  cell sky130_fd_sc_hd__dfrtp_1 (noninv, pins=4, area=25.02) is a direct match for cell type $_DFF_PN0_.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+  cell sky130_fd_sc_hd__dfbbn_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_NNN_.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbn_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtn_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+  cell sky130_fd_sc_hd__dfbbp_1 (noninv, pins=6, area=32.53) is a direct match for cell type $_DFFSR_PNN_.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE|IQ&!DE' in pin attribute of cell 'sky130_fd_sc_hd__edfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfbbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfrtp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfsbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfstp_4' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sdfxtp_4' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxbp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_1' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_2' - skipping.
+Warning: Found unsupported expression 'D&DE&!SCE|IQ&!DE&!SCE|SCD&SCE' in pin attribute of cell 'sky130_fd_sc_hd__sedfxtp_4' - skipping.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_1 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    \sky130_fd_sc_hd__dfrtn_1 _DFF_NN0_ (.CLK_N( C), .D( D), .Q( Q), .RESET_B( R));
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_1 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    \sky130_fd_sc_hd__dfbbn_1 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \sky130_fd_sc_hd__dfbbp_1 _DFFSR_PNN_ (.CLK( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+3.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router':
+  mapped 40 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router':
+  mapped 40 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter':
+  mapped 3 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router':
+  mapped 40 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router':
+  mapped 40 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer':
+Mapping DFF cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo':
+  mapped 265 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_1 cells.
+Mapping DFF cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5':
+Mapping DFF cells in module `\noc_mesh_2x2':
+Mapping DFF cells in module `\xy_route_compute':
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \noc_mesh_2x2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \xy_route_compute..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+  Optimizing cells in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+  Optimizing cells in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+  Optimizing cells in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+  Optimizing cells in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+  Optimizing cells in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+  Optimizing cells in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+  Optimizing cells in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+  Optimizing cells in module \noc_mesh_2x2.
+  Optimizing cells in module \xy_route_compute.
+Performed a total of 0 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router'.
+Finding identical cells in module `$paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router'.
+Finding identical cells in module `$paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter'.
+Finding identical cells in module `$paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router'.
+Finding identical cells in module `$paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router'.
+Finding identical cells in module `$paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer'.
+Finding identical cells in module `$paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo'.
+Finding identical cells in module `$paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5'.
+Finding identical cells in module `\noc_mesh_2x2'.
+Finding identical cells in module `\xy_route_compute'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router..
+Finding unused cells or wires in module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router..
+Finding unused cells or wires in module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter..
+Finding unused cells or wires in module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router..
+Finding unused cells or wires in module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router..
+Finding unused cells or wires in module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer..
+Finding unused cells or wires in module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo..
+Finding unused cells or wires in module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5..
+Finding unused cells or wires in module \noc_mesh_2x2..
+Finding unused cells or wires in module \xy_route_compute..
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.
+Optimizing module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.
+Optimizing module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.
+Optimizing module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.
+Optimizing module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.
+Optimizing module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer.
+Optimizing module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.
+Optimizing module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5.
+Optimizing module noc_mesh_2x2.
+Optimizing module xy_route_compute.
+
+4.9. Finished OPT passes. (There is nothing left to do.)
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router...
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\route_active [4] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\route_active [3] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\route_active [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\route_active [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\route_active [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[4] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[1] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_valid [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_valid [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_valid [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_valid [3] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[1] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_valid [4] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[0] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[0] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[0] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[1] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[0] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[1] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[1] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[2] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[2] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[2] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[0] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[4] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[4] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[4] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[3] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[3] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[3] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[2] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[2] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[2] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[3] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[3] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[1] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[3] [0] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[4] [2] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\lock_owner[4] [1] is used but has no driver.
+Warning: Wire $paramod$16b1b6d2cab9f55f91ad634a8d330bd04ff60a59\noc_router.\saved_route[0] [0] is used but has no driver.
+Checking module $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router...
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\route_active [4] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\route_active [3] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\route_active [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\route_active [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\route_active [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[3] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[3] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[3] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[4] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[4] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[4] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_valid [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_valid [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_valid [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_valid [3] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_valid [4] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[0] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[0] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[0] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[1] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[1] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[1] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[2] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[2] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\lock_owner[2] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[4] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[4] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[4] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[3] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[3] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[3] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[2] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[2] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[2] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[1] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[1] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[1] [0] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[0] [2] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[0] [1] is used but has no driver.
+Warning: Wire $paramod$2c1e62081910e7a98a86c9eb22e502336d86f2b2\noc_router.\saved_route[0] [0] is used but has no driver.
+Checking module $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter...
+Warning: Wire $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.\priority_ptr [2] is used but has no driver.
+Warning: Wire $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.\priority_ptr [1] is used but has no driver.
+Warning: Wire $paramod$48e0c41fbf4de6d21feb22951b03b6a9cbbb12e4\rr_arbiter.\priority_ptr [0] is used but has no driver.
+Checking module $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router...
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\route_active [4] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\route_active [3] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\route_active [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\route_active [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\route_active [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[3] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[3] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[3] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[4] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[4] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[4] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_valid [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_valid [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_valid [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_valid [3] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_valid [4] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[0] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[0] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[0] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[1] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[1] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[1] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[2] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[2] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\lock_owner[2] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[4] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[4] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[4] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[3] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[3] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[3] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[2] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[2] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[2] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[1] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[1] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[1] [0] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[0] [2] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[0] [1] is used but has no driver.
+Warning: Wire $paramod$85325d27d40a691cebb0aea8b94b22ca68ec6b69\noc_router.\saved_route[0] [0] is used but has no driver.
+Checking module $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router...
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\route_active [4] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\route_active [3] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\route_active [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\route_active [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\route_active [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[3] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[3] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[3] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[4] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[4] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[4] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_valid [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_valid [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_valid [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_valid [3] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_valid [4] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[0] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[0] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[0] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[1] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[1] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[1] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[2] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[2] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\lock_owner[2] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[4] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[4] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[4] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[3] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[3] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[3] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[2] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[2] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[2] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[1] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[1] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[1] [0] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[0] [2] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[0] [1] is used but has no driver.
+Warning: Wire $paramod$8fe308ede126c46bbc823fb0697db6e1f0f66830\noc_router.\saved_route[0] [0] is used but has no driver.
+Checking module $paramod$c5d3534b1435855d82491dbbefaa486e42bbfe9b\input_buffer...
+Checking module $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo...
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\underflow is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\overflow is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [61] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [60] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [59] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [58] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [57] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [56] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [55] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [54] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [53] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [52] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [51] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [50] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [49] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [48] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [47] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [46] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [45] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [44] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [43] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [42] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [41] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [40] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [39] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [38] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [37] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [36] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [35] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [34] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [33] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [32] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [31] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [30] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [29] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [28] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [27] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [26] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [25] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [24] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [23] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [22] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [21] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [20] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [19] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [18] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [17] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [16] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [15] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [14] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [13] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [12] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [11] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [10] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [9] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [8] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [7] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [6] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [5] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [4] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [3] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [2] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [63] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [62] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [61] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [60] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [59] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [58] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [57] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [56] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [55] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [54] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [53] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [52] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [51] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [50] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [49] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [48] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [47] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [46] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [45] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [44] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [43] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [42] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [41] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [40] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [39] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [38] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [37] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [36] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [35] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [34] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [33] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [32] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [31] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [30] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [29] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [28] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [27] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [26] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [25] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [24] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [23] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [22] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [21] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [20] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [19] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [18] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [17] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [16] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [15] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [14] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [13] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [12] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [11] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [10] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [9] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [8] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [7] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [6] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [5] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [4] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [3] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [2] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[2] [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [63] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [62] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [61] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [60] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [59] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [58] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [57] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [56] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [55] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [54] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [53] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [52] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [51] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [50] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [49] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [48] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [47] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [46] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [45] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [44] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [43] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [42] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [41] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [40] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [39] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [38] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [37] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [36] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [35] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [34] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [33] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [32] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [31] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [30] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [29] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [28] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [27] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [26] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [25] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [24] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [23] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [22] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [21] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [20] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [19] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [18] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [17] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [16] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [15] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [14] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [13] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [12] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [11] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [10] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [9] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [8] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [7] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [6] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [5] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [4] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [3] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [2] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[1] [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [63] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [62] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [61] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [60] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [59] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [58] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [57] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [56] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [55] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [54] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [53] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [52] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [51] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [50] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [49] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [48] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [47] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [46] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [45] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [44] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [43] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [42] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [41] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [40] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [39] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [38] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [37] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [36] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [35] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [34] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [33] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [32] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [31] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [30] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [29] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [28] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [27] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [26] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [25] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [24] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [23] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [22] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [21] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [20] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [19] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [18] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [17] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [16] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [15] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [14] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [13] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [12] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [11] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [10] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [9] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [8] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [7] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [6] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [5] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [4] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [3] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [2] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[0] [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\count [2] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\count [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\count [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\wr_ptr [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\wr_ptr [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\rd_ptr [1] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\rd_ptr [0] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [63] is used but has no driver.
+Warning: Wire $paramod$c6653dcf143a842daaa891bd3981b6d470765ae6\sync_fifo.\mem[3] [62] is used but has no driver.
+Checking module $paramod$d3968d31ba5d64b19985d9b860db2545888a433a\crossbar_5x5...
+Checking module noc_mesh_2x2...
+Checking module xy_route_compute...
+Found and reported 428 problems.
+
+6. Executing JSON backend.
+
+Warnings: 454 unique messages, 662 total
+End of script. Logfile hash: 28955bdb59, CPU: user 1.36s system 0.07s, MEM: 144.34 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 25% 2x opt_expr (0 sec), 22% 2x read_json (0 sec), ...
